@@ -1,0 +1,1 @@
+Na Brach React-App está sendo desenvolvido uma espécie de planilha para criar orçamentos de projetos, para executá-la basta dá em seu terminal um npm run serve para rodar o servidor, está configurado para rodar na porta 5000, e um npm start para rodar o projeto que irá rodar na porta 3000.
